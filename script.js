@@ -1424,6 +1424,11 @@ function refreshRejected() {
   showToast('🔄 Rejected refreshed', 'info');
 }
 
+function closeRejectModal() {
+  const modal = $('rejectModal');
+  if (modal) modal.style.display = 'none';
+}
+
 async function toggleRejectApproval(orderId, approve) {
   const action = approve ? 'Approve' : 'Reject';
 
